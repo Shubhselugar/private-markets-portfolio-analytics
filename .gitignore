@@ -1,0 +1,6 @@
+/research/
+/pip-analytics/
+__pycache__/
+.pytest_cache/
+*.pyc
+push_to_github.bat
